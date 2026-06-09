@@ -1,3 +1,4 @@
+
 /**
  * Returns a Map of the ItemObjects associated with the give name
  * @type {Map<String, {
@@ -44,7 +45,9 @@ itemList.set("amethyst_shard", {img: "/minecraft/items/amethyst_shard"});
 itemList.set("bamboo", {img: "/minecraft/items/bamboo"});
 itemList.set("blaze_rod", {img: "/minecraft/items/blaze_rod"});
 itemList.set("bowl", {img: "/minecraft/items/bowl"});
+itemList.set("bread", {img: "/minecraft/items/bread"});
 itemList.set("brick", {img: "/minecraft/items/brick"});
+itemList.set("bundle", {img: "/minecraft/items/bundle"});
 itemList.set("coal", {img: "/minecraft/items/coal"});
 itemList.set("charcoal", {img: "/minecraft/items/charcoal"});
 itemList.set("chorus_fruit", {img: "/minecraft/items/chorus_fruit"});
@@ -57,6 +60,7 @@ itemList.set("ender_pearl", {img: "/minecraft/items/ender_pearl"});
 itemList.set("feather", {img: "/minecraft/items/feather"});
 itemList.set("fermented_spider_eye", {img: "/minecraft/items/fermented_spider_eye"});
 itemList.set("fire_charge", {img: "/minecraft/items/fire_charge"});
+itemList.set("fishing_rod", {img: "/minecraft/items/fishing_rod"});
 itemList.set("glass_bottle", {img: "/minecraft/items/glass_bottle"});
 itemList.set("glass_pane", {img: "/minecraft/items/glass_pane"});
 itemList.set("glistering_melon_slice", {img: "/minecraft/items/glistering_melon_slice"});
@@ -82,12 +86,26 @@ itemList.set("sugar", {img: "/minecraft/items/sugar"});
 itemList.set("totem_of_undying", {img: "/minecraft/items/totem_of_undying", rarity: "#FFFF55"});
 itemList.set("turtle_scute", {img: "/minecraft/items/turtle_scute"});
 itemList.set("wheat", {img: "/minecraft/items/wheat"});
+itemList.set("wheat_seeds", {img: "/minecraft/items/wheat_seeds"});
 itemList.set("iron_ingot", {img: "/minecraft/items/iron_ingot"});
+itemList.set("iron_sword", {img: "/minecraft/items/iron_sword"});
+itemList.set("iron_pickaxe", {img: "/minecraft/items/iron_pickaxe"});
+itemList.set("lapis_lazuli", {img: "/minecraft/items/lapis_lazuli"});
+itemList.set("nautilus_shell", {img: "/minecraft/items/nautilus_shell"});
+itemList.set("porkchop", {img: "/minecraft/items/porkchop"});
+itemList.set("stone_hoe", {img: "/minecraft/items/stone_hoe"});
 itemList.set("flint", {img: "/minecraft/items/flint"});
 itemList.set("heart_of_the_sea", {img: "/minecraft/items/heart_of_the_sea", rarity: "#FFFF55"});
 itemList.set("honey_bottle", {img: "/minecraft/items/honey_bottle"});
 itemList.set("debug_stick", {img: "/minecraft/items/debug_stick", animated: true, rarity: "#FF55FF"});
 
+itemList.set("breeze_rod", {img: "/minecraft/items/breeze_rod"});
+itemList.set("sweet_berries", {img: "/minecraft/items/sweet_berries"});
+itemList.set("glow_berries", {img: "/minecraft/items/glow_berries"});
+itemList.set("dandelion", {img: "/minecraft/items/dandelion"});
+itemList.set("golden_dandelion", {img: "/minecraft/items/golden_dandelion"});
+itemList.set("goat_horn", {img: "/minecraft/items/goat_horn", rarity: "#FFFF55"});
+itemList.set("shulker_shell", {img: "/minecraft/items/shulker_shell"});
 
 itemList.set("cactus", {img: "/minecraft/blocks/cactus"});
 itemList.set("clay", {img: "/minecraft/blocks/clay"});
@@ -106,6 +124,7 @@ itemList.set("snow_block", {img: "/minecraft/blocks/snow_block"});
 itemList.set("soul_sand", {img: "/minecraft/blocks/soul_sand"});
 itemList.set("grass_block", {img: "/minecraft/blocks/grass_block"});
 itemList.set("mycelium", {img: "/minecraft/blocks/mycelium"});
+itemList.set("oak_planks", {img: "/minecraft/blocks/oak_planks"});
 itemList.set("end_rod", {img: "/minecraft/blocks/end_rod"});
 
 
@@ -145,14 +164,44 @@ itemList.set("yellow_stained_glass_pane", {img: "/minecraft/stained_glass/yellow
 
 itemList.set("clay_brush_command", {img: "/items/clay_brush_command"});
 itemList.set("clay_brush_poi", {img: "/items/clay_brush_poi"});
-itemList.set("clay_brush_work", {img: "/items/clay_brush_work"});
 
 itemList.set("clay_cookie", {img: "/items/clay_cookie"});
 itemList.set("clay_goggles", {img: "/items/clay_goggles", armor: 1});
 itemList.set("clay_disruptor", {img: "/items/clay_disruptor"});
 itemList.set("terracotta_disruptor", {img: "/items/terracotta_disruptor"});
 itemList.set("slime_boots", {img: "/items/slime_boots", armor: 2});
+itemList.set("statometer", {img: "/items/statometer"});
 
+itemList.set("hamster_wheel", {img: "/blocks/hamster_wheel"});
+itemList.set("chip_assembler", {img: "/blocks/chip_assembler"});
+itemList.set("easel", {img: "/blocks/easel"});
+itemList.set("escritoire", {img: "/blocks/escritoire"});
+
+
+itemList.set("blank_chip", {img: "/chips/blank_chip"});
+itemList.set("poi_chip", {img: "/chips/poi_chip"});
+itemList.set("combat_chip", {img: "/chips/combat_chip"});
+itemList.set("dig_chip", {img: "/chips/dig_chip"});
+itemList.set("pick_up_items_chip", {img: "/chips/pick_up_items_chip"});
+itemList.set("plant_seeds_chip", {img: "/chips/plant_seeds_chip"});
+itemList.set("harvest_crops_chip", {img: "/chips/harvest_chip"});
+itemList.set("fishing_chip", {img: "/chips/fishing_chip"});
+itemList.set("target_animals_chip", {img: "/chips/target_animals_chip"});
+itemList.set("target_monsters_chip", {img: "/chips/target_monsters_chip"});
+itemList.set("target_animals_no_babies_chip", {img: "/chips/target_monsters_no_babies_chip"});
+itemList.set("blueprint_chip", {img: "/chips/blueprint_chip"});
+
+
+itemList.set("blank_addon", {img: "/addons/blank_addon"});
+itemList.set("range_addon", {img: "/addons/range_addon"});
+itemList.set("no_break_addon", {img: "/addons/no_break_addon"});
+itemList.set("treasury_addon", {img: "/addons/treasury_addon"});
+itemList.set("target_animals_addon", {img: "/addons/target_animals_addon"});
+itemList.set("target_monsters_addon", {img: "/addons/target_monsters_addon"});
+itemList.set("target_ignore_babies_addon", {img: "/addons/target_ignore_babies_addon"});
+
+itemList.set("blueprint_page", {img: "/items/blueprint_page"});
+itemList.set("farm_blueprint", {img: "/items/farm_blueprint"});
 
 itemList.set("shear_blade", {img: "/items/shear_blade", damage: 5, att_speed: 1.6});
 itemList.set("sharpened_stick", {img: "/items/sharpened_stick", damage: 4, att_speed: 1.6});
@@ -189,4 +238,3 @@ itemList.set("white_clay_soldier", {img: "/soldiers/white_clay_soldier"});
 itemList.set("yellow_clay_soldier", {img: "/soldiers/yellow_clay_soldier"});
 itemList.set("bricked_clay_soldier", {img: "/soldiers/bricked_clay_soldier"});
 
-itemList.set("hamster_wheel", {img: "/hamster_wheel"});

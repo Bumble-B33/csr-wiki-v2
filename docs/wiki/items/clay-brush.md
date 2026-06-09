@@ -10,16 +10,6 @@
   </template>
 </ImgInfo>
 
-## Work Mode
-<ImgInfo>
-  <template v-slot:img>
-    <Item name="clay_brush_work"/>
-  </template>
-  <template v-slot:info>
-    Cycles through the possible jobs Soldier can do.
-  </template>
-</ImgInfo>
-
 ## POI Mode
 <ImgInfo>
   <template v-slot:img>

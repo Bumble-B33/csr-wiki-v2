@@ -12,6 +12,7 @@
 
 <script>
 import {getItem} from "./registry/items.js"
+import { withBase } from 'vuepress/client'
 
 export default {
   name: "ItemSlider",
@@ -44,9 +45,9 @@ export default {
     },
     getImg: function () {
       if (this.getItemSource.animated) {
-        return `/csr-wiki/images${this.getItemSource.img}.gif`;
+        return withBase(`/images${this.getItemSource.img}.gif`);
       }
-      return `/csr-wiki/images${this.getItemSource.img}.png`;
+      return withBase(`/images${this.getItemSource.img}.png`);
     },
     generateName: function () {
       const splittedNames = this.items[this.currentIndex].split("_");

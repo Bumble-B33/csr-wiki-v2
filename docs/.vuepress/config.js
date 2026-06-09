@@ -6,17 +6,18 @@ export default defineUserConfig({
     lang: 'en-US',
     title: 'Wiki',
     description: 'Welcome to the Clay Soldiers Remake Wiki',
-    base: '/csr-wiki/',
+    base: '/csr-wiki-v2/',
 
     theme: defaultTheme({
         logo: '/images/logo/clay_soldiers_logo.png',
         navbar: [
             {
-                text: '1.21.1',
+                text: '26.1.2',
                 children: [
                     {
-                        text: '26.1.2',
-                        link: 'https://github.com/Bumble-B33/csr-wiki-v2'}
+                        text: '1.21.1',
+                        link: 'https://bumble-b33.github.io/csr-wiki/'
+                    }
                 ],
             },
             '/',
@@ -25,7 +26,6 @@ export default defineUserConfig({
                 children: [
                     '/getting-started',
                     '/wiki/',
-                    '/create-items/'
                 ]
             }
         ],
@@ -75,28 +75,14 @@ export default defineUserConfig({
                         'clay-pouch.md',
                         'clay-staff.md',
                         'clay-disruptor',
-                        'hamster-wheel.md'
+                        'statometer.md',
+                        'hamster-wheel.md',
+                        'chips-and-addons.md',
+                        'blueprints.md'
                     ],
                 }
 
             ],
-            '/create-items/': [
-                {
-                    text: 'Content',
-                    children: [
-                        "/create-items/",
-                        "/create-items/items",
-                        "/create-items/pois",
-                        "/create-items/teams",
-                        "/create-items/itemsettypes",
-                        "/create-items/tags",
-                        "/create-items/example",
-                        "/create-items/holdable-values",
-                        "/create-items/soldier-properties",
-                        "/create-items/common-values",
-                    ]
-                }
-            ]
         },
     }),
     head: [

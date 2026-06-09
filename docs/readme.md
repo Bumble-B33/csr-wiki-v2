@@ -11,10 +11,6 @@ actions:
     link: /wiki/
     type: secondary
 
-  - text: Create your own Items
-    link: /create-items/
-    type: secondary
-
 features:
   - title: Create and Customize Miniature Armies
     details: Craft tiny clay soldiers in various colors and watch them come to life!  Equip them with weapons, armor, and special items to enhance their abilities.

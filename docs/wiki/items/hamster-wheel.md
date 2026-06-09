@@ -13,7 +13,7 @@
 Clay Soldier can be ordered to run in the wheel with a [Clay Brush](./clay-brush.md#clay_brush_poi).
 Set the Clay Brush to POI Mode, Left-click the Hamster Wheel with Brush, then Right-click the Clay Soldier.
 ::: info
-Soldiers need to be [loyal](../clay-soldiers.md#gaining-loyalty-from-a-team) to Player in ordere to use the Hamster Wheel.
+Soldiers need to be [loyal](../clay-soldiers.md#gaining-loyalty-from-a-team) to Player or using a [Poi Chip](chips-and-addons.md) in ordere to use the Hamster Wheel.
 :::
 
 ![Hamster Wheel Soldier Running](../../assets/hamster-wheel-run.gif)

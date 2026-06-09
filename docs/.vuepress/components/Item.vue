@@ -12,19 +12,12 @@
                   :img_size="size" :xoffset="offset" :yoffset="yOffset">
       <img :src="getImg" class="item-img" :alt="name + ' is not found'" decoding="async" loading="lazy"/>
     </tooltip-item>
-
-    <tooltip-smithing v-if="getType === 'smithing'" :item_name="generateName"
-                      :description="getItemSource.description" :applies_to="getItemSource.applies_to"
-                      :ingredient="getItemSource.ingredient"
-                      :img_size="size" :xoffset="offset">
-      <img :src="getImg" class="item-img" :alt="name + ' is not found'" decoding="async" loading="lazy"/>
-    </tooltip-smithing>
   </div>
 </template>
 
 <script>
 import {getItem} from "./registry/items.js"
-
+import { withBase } from 'vuepress/client'
 
 export default {
   props: {
@@ -59,9 +52,9 @@ export default {
     },
     getImg: function () {
       if (this.getItemSource.animated) {
-        return `/csr-wiki/images${this.getItemSource.img}.gif`;
+        return withBase(`/images${this.getItemSource.img}.gif`);
       }
-      return `/csr-wiki/images${this.getItemSource.img}.png`;
+      return withBase(`/images${this.getItemSource.img}.png`);
     },
     generateName: function () {
       const names = this.name.split("_");

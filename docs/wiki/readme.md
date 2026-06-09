@@ -3,11 +3,16 @@
 ## Clay Soldier Overview
 * [Clay Soldiers](clay-soldiers)
 * [Mounts](mounts.md)
-* [Let them do the Work](work.md)
+* [Loyalty and Jobs](work.md)
+
+## Soldier Items
+
+* [Clay Soldier Items](default-items.md) - an overview of all Items Soldier can hold or wear.
+
 
 ## Items
 
-Explore the new unique items introduced.
+An overview all new items introduced.
 * [Clay Soldier Dolls](./items/soldier-puppet.md)
 * [Clay Horses](./items/clay-horses.md)
 * [Clay Brush](./items/clay-brush.md)
@@ -16,9 +21,12 @@ Explore the new unique items introduced.
 * [Slime Boots](./items/slime-boots.md)
 * [Clay Pouch](./items/clay-pouch.md)
 * [Clay Staff](./items/clay-staff.md)
-
 * [Clay Disruptor](./items/clay-disruptor.md)
+* [Statometer](./items/statometer.md)
 * [Hamster Wheel](./items/hamster-wheel.md)
+* [Chips and Addons](./items/chips-and-addons.md)
+* [Blueprints](./items/blueprints.md)
+
 
 ## Commands
 * [Item Set](./commands.md#csr-items)
@@ -29,11 +37,4 @@ Explore the new unique items introduced.
 
 
 ## Game Settings & Configuration
-* [Gamerule](./config.md#game-rules)
 * [Config File](./config.md#configuration-settings)
-* [Blueprint Datapack](./config.md#blueprint-datapack)
-
-
-## Soldier Items
-
-* [Clay Soldier Items](default-items.md) - an overview of all Items Soldier can hold or wear.
