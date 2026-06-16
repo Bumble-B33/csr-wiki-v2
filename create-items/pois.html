@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.30" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      [data-theme='dark'] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background-color: var(--vp-c-bg);
+      }
+    </style>
+    <script>
+      const useChoice = localStorage.getItem('vuepress-color-scheme')
+      const systemStatus =
+        'matchMedia' in window
+          ? window.matchMedia('(prefers-color-scheme: dark)').matches
+          : false
+
+      if (useChoice === 'light') {
+        document.documentElement.dataset.theme = 'light'
+      } else if (useChoice === 'dark' || systemStatus) {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+    <link rel="icon" type="image/png" href="/csr-wiki/images/logo/favicon-96x96.png" sizes="96x96"><link rel="icon" type="image/svg+xml" href="/csr-wiki/images/logo/favicon.svg"><link rel="shortcut icon" href="/csr-wiki/images/logo/favicon.ico"><link rel="apple-touch-icon" href="/csr-wiki/images/logo/apple-touch-icon.png" sizes="180x180"><meta name="apple-mobile-web-app-title" content="CSR Wiki"><link rel="manifest" href="/csr-wiki/images/logo/site.webmanifest"><title>Creating Soldier POIs | Wiki</title><meta name="description" content="Welcome to the Clay Soldiers Remake Wiki">
+    <link rel="preload" href="/csr-wiki-v2/assets/style-RIYk8-dz.css" as="style"><link rel="stylesheet" href="/csr-wiki-v2/assets/style-RIYk8-dz.css">
+    <link rel="modulepreload" href="/csr-wiki-v2/assets/app-CURSN12b.js"><link rel="modulepreload" href="/csr-wiki-v2/assets/pois-badJJmlq.js">
+    <link rel="prefetch" href="/csr-wiki-v2/assets/getting-started-RyyLTgdH.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/readme-GiYqN6Dk.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/common-values-BeR5nKvB.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/example-Bx70eNqZ.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/holdable-values-Bu2SgDjj.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/items-O6fMWFBK.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/itemsettypes-C0Czphq1.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/readme-XIhxu3IS.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/soldier-properties-B8evCvO9.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/soldier-property-int-B0RGa8-q.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/tags-DXKIbnOX.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/teams-D9nE54Bk.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/vehicle_properties-8BVCM8k-.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-soldiers-CZ3cdEGd.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/commands-CnSFK0EL.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/config-sGFnWq3Y.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/default-items-Bvt5GC1x.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/mounts-Drk6v0mW.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/readme-DTojVe76.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/work-D6gY0J8Q.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/blueprints-Bs_qdHAn.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/chips-and-addons-h3aWiFMq.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-brush-CLkJ0g9y.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-cookie-fabJD9gi.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-disruptor-BQiYeNMg.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-goggles-BzLqW6E6.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-horses-QkBj87H5.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-pouch-CjuoN6uq.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/clay-staff-DayjVl0p.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/hamster-wheel-BROReKUo.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/slime-boots-bT5jybIj.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/soldier-puppet-izLVTc01.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/statometer-IE8NKDqF.js" as="script"><link rel="prefetch" href="/csr-wiki-v2/assets/404.html-jIgkYbii.js" as="script">
+  </head>
+  <body>
+    <div id="app"><!--[--><div class="vp-theme-container no-sidebar external-link-icon" vp-container><!--[--><header class="vp-navbar" vp-navbar><div class="vp-toggle-sidebar-button" title="toggle sidebar" aria-expanded="false" role="button" tabindex="0"><div class="icon" aria-hidden="true"><span></span><span></span><span></span></div></div><span><a class="route-link" href="/csr-wiki-v2/"><img class="vp-site-logo" src="/csr-wiki-v2/images/logo/clay_soldiers_logo.png" alt="Wiki"><span class="vp-site-name vp-hide-mobile" aria-hidden="true">Wiki</span></a></span><div class="vp-navbar-items-wrapper" style=""><!--[--><!--]--><nav class="vp-navbar-items vp-hide-mobile" aria-label="site navigation"><!--[--><div class="vp-navbar-item"><div class="vp-navbar-dropdown-wrapper"><button class="vp-navbar-dropdown-title" type="button" aria-label="26.1.2"><span class="title">26.1.2</span><span class="arrow down"></span></button><button class="vp-navbar-dropdown-title-mobile" type="button" aria-label="26.1.2"><span class="title">26.1.2</span><span class="right arrow"></span></button><ul class="vp-navbar-dropdown" style="display:none;"><!--[--><li class="vp-navbar-dropdown-item"><a class="auto-link external-link" href="https://bumble-b33.github.io/csr-wiki/" aria-label="1.21.1" rel="noopener noreferrer" target="_blank"><!--[--><!--[--><!--]--><!--]-->1.21.1<!--[--><!--[--><!--]--><!--]--></a></li><!--]--></ul></div></div><div class="vp-navbar-item"><a class="route-link auto-link" href="/csr-wiki-v2/" aria-label="Home"><!--[--><!--[--><!--]--><!--]-->Home<!--[--><!--[--><!--]--><!--]--></a></div><div class="vp-navbar-item"><div class="vp-navbar-dropdown-wrapper"><button class="vp-navbar-dropdown-title" type="button" aria-label="Content"><span class="title">Content</span><span class="arrow down"></span></button><button class="vp-navbar-dropdown-title-mobile" type="button" aria-label="Content"><span class="title">Content</span><span class="right arrow"></span></button><ul class="vp-navbar-dropdown" style="display:none;"><!--[--><li class="vp-navbar-dropdown-item"><a class="route-link auto-link" href="/csr-wiki-v2/getting-started.html" aria-label="Getting Started"><!--[--><!--[--><!--]--><!--]-->Getting Started<!--[--><!--[--><!--]--><!--]--></a></li><li class="vp-navbar-dropdown-item"><a class="route-link auto-link" href="/csr-wiki-v2/wiki/" aria-label="Wiki"><!--[--><!--[--><!--]--><!--]-->Wiki<!--[--><!--[--><!--]--><!--]--></a></li><!--]--></ul></div></div><!--]--></nav><!--[--><!--]--><button type="button" class="vp-toggle-color-mode-button" title="toggle color mode"><svg class="light-icon" viewbox="0 0 32 32" style=""><path d="M16 12.005a4 4 0 1 1-4 4a4.005 4.005 0 0 1 4-4m0-2a6 6 0 1 0 6 6a6 6 0 0 0-6-6z" fill="currentColor"></path><path d="M5.394 6.813l1.414-1.415l3.506 3.506L8.9 10.318z" fill="currentColor"></path><path d="M2 15.005h5v2H2z" fill="currentColor"></path><path d="M5.394 25.197L8.9 21.691l1.414 1.415l-3.506 3.505z" fill="currentColor"></path><path d="M15 25.005h2v5h-2z" fill="currentColor"></path><path d="M21.687 23.106l1.414-1.415l3.506 3.506l-1.414 1.414z" fill="currentColor"></path><path d="M25 15.005h5v2h-5z" fill="currentColor"></path><path d="M21.687 8.904l3.506-3.506l1.414 1.415l-3.506 3.505z" fill="currentColor"></path><path d="M15 2.005h2v5h-2z" fill="currentColor"></path></svg><svg class="dark-icon" viewbox="0 0 32 32" style="display:none;"><path d="M13.502 5.414a15.075 15.075 0 0 0 11.594 18.194a11.113 11.113 0 0 1-7.975 3.39c-.138 0-.278.005-.418 0a11.094 11.094 0 0 1-3.2-21.584M14.98 3a1.002 1.002 0 0 0-.175.016a13.096 13.096 0 0 0 1.825 25.981c.164.006.328 0 .49 0a13.072 13.072 0 0 0 10.703-5.555a1.01 1.01 0 0 0-.783-1.565A13.08 13.08 0 0 1 15.89 4.38A1.015 1.015 0 0 0 14.98 3z" fill="currentColor"></path></svg></button><!----></div></header><!--]--><div class="vp-sidebar-mask"></div><!--[--><aside class="vp-sidebar" vp-sidebar><nav class="vp-navbar-items" aria-label="site navigation"><!--[--><div class="vp-navbar-item"><div class="vp-navbar-dropdown-wrapper"><button class="vp-navbar-dropdown-title" type="button" aria-label="26.1.2"><span class="title">26.1.2</span><span class="arrow down"></span></button><button class="vp-navbar-dropdown-title-mobile" type="button" aria-label="26.1.2"><span class="title">26.1.2</span><span class="right arrow"></span></button><ul class="vp-navbar-dropdown" style="display:none;"><!--[--><li class="vp-navbar-dropdown-item"><a class="auto-link external-link" href="https://bumble-b33.github.io/csr-wiki/" aria-label="1.21.1" rel="noopener noreferrer" target="_blank"><!--[--><!--[--><!--]--><!--]-->1.21.1<!--[--><!--[--><!--]--><!--]--></a></li><!--]--></ul></div></div><div class="vp-navbar-item"><a class="route-link auto-link" href="/csr-wiki-v2/" aria-label="Home"><!--[--><!--[--><!--]--><!--]-->Home<!--[--><!--[--><!--]--><!--]--></a></div><div class="vp-navbar-item"><div class="vp-navbar-dropdown-wrapper"><button class="vp-navbar-dropdown-title" type="button" aria-label="Content"><span class="title">Content</span><span class="arrow down"></span></button><button class="vp-navbar-dropdown-title-mobile" type="button" aria-label="Content"><span class="title">Content</span><span class="right arrow"></span></button><ul class="vp-navbar-dropdown" style="display:none;"><!--[--><li class="vp-navbar-dropdown-item"><a class="route-link auto-link" href="/csr-wiki-v2/getting-started.html" aria-label="Getting Started"><!--[--><!--[--><!--]--><!--]-->Getting Started<!--[--><!--[--><!--]--><!--]--></a></li><li class="vp-navbar-dropdown-item"><a class="route-link auto-link" href="/csr-wiki-v2/wiki/" aria-label="Wiki"><!--[--><!--[--><!--]--><!--]-->Wiki<!--[--><!--[--><!--]--><!--]--></a></li><!--]--></ul></div></div><!--]--></nav><!--[--><!--]--><!----><!--[--><!--]--></aside><!--]--><!--[--><main class="vp-page"><!--[--><!--]--><div vp-content><!--[--><!--]--><div id="content"><h1 id="creating-soldier-pois" tabindex="-1"><a class="header-anchor" href="#creating-soldier-pois"><span>Creating Soldier POIs</span></a></h1><p>Points of Interest (POIs) are blocks or items that soldiers interact with to gain effects, rather than picking them up.</p><div class="language-bash" data-highlighter="prismjs" data-ext="sh"><pre><code class="language-bash"><span class="line">└─ data</span>
+<span class="line">   └─ <span class="token punctuation">(</span>your data pack name<span class="token punctuation">)</span></span>
+<span class="line">      └─ data-maps</span>
+<span class="line">         ├─ item</span>
+<span class="line">         │  └─ soldier_poi.json          <span class="token comment"># &lt;- For interactable items</span></span>
+<span class="line">         └─ block</span>
+<span class="line">            └─ soldier_poi.json          <span class="token comment"># &lt;- For Blocks soldiers can interact</span></span>
+<span class="line">      </span>
+<span class="line"></span></code></pre></div><p>Whether an interactable Item or Block is created is determent by folder.</p><p>The base structure for <code>soldier_poi.json</code> is:</p><div class="language-json" data-highlighter="prismjs" data-ext="json"><pre><code class="language-json"><span class="line"><span class="token punctuation">{</span></span>
+<span class="line">  <span class="token property">&quot;values&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">    <span class="token property">&quot;modid:item_name&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">      <span class="token property">&quot;effect&quot;</span><span class="token operator">:</span> <span class="token punctuation">[</span></span>
+<span class="line">        <span class="token comment">// Effects to apply when a soldier interacts with this item</span></span>
+<span class="line">      <span class="token punctuation">]</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;predicate&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">        <span class="token comment">// Conditions under which this item can be used as a POI</span></span>
+<span class="line">      <span class="token punctuation">}</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;break_chance&quot;</span><span class="token operator">:</span> number <span class="token comment">// Likelihood of the item breaking after use (0.0 - 1.0)</span></span>
+<span class="line">    <span class="token punctuation">}</span><span class="token punctuation">,</span></span>
+<span class="line">    ...</span>
+<span class="line">  <span class="token punctuation">}</span></span>
+<span class="line"><span class="token punctuation">}</span></span>
+<span class="line"></span></code></pre></div><p>The <code>effect</code> is a <a class="route-link" href="/csr-wiki-v2/create-items/holdable-values.html#pickup-functions">Pick Function</a> and the <code>predicate</code> is the same <a class="route-link" href="/csr-wiki-v2/create-items/holdable-values.html#predicate">Predicate</a> as for Items. The <code>break_chance</code> describes how like it is the item breaks after a Soldier uses it. It is between <code>[0.0 - 1.0]</code>. A value of <code>0.0</code> means it will never break, while <code>1.0</code> ensures it always breaks.</p><div class="hint-container caution"><p class="hint-container-title">Caution</p><p>Always ensure that the <code>Predicate</code> checks if the <code>Effect</code> is not already applied. Otherwise, soldiers may get stuck repeatedly interacting with the same POI.</p></div><h3 id="examples" tabindex="-1"><a class="header-anchor" href="#examples"><span>Examples</span></a></h3><div class="vp-code-tabs"><div class="vp-code-tabs-nav" role="tablist"><button type="button" class="vp-code-tab-nav active" role="tab" aria-controls="v-0" aria-selected="true">Item</button><button type="button" class="vp-code-tab-nav" role="tab" aria-controls="v-1" aria-selected="false">Block</button></div><!--[--><div class="vp-code-tab active" id="v-0" role="tabpanel" aria-expanded="true"><div class="vp-code-tab-title">Item</div><!--[--><div class="language-json" data-highlighter="prismjs" data-ext="json"><pre><code class="language-json"><span class="line">If you want soldiers to gain the Conduit Power effect</span>
+<span class="line">when interacting with a Heart of the Sea item<span class="token punctuation">,</span></span>
+<span class="line">use the following definition<span class="token operator">:</span></span>
+<span class="line">We would put this under the item directory.</span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span class="token property">&quot;minecraft:heart_of_the_sea&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">  <span class="token property">&quot;effect&quot;</span><span class="token operator">:</span> <span class="token punctuation">[</span></span>
+<span class="line">    <span class="token punctuation">{</span></span>
+<span class="line">      <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:apply_effect&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;effect&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">        <span class="token property">&quot;duration&quot;</span><span class="token operator">:</span> <span class="token number">360</span><span class="token punctuation">,</span></span>
+<span class="line">        <span class="token property">&quot;effect&quot;</span><span class="token operator">:</span> <span class="token string">&quot;minecraft:conduit_power&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">        <span class="token property">&quot;operation&quot;</span><span class="token operator">:</span> <span class="token string">&quot;add&quot;</span></span>
+<span class="line">      <span class="token punctuation">}</span></span>
+<span class="line">    <span class="token punctuation">}</span></span>
+<span class="line">  <span class="token punctuation">]</span><span class="token punctuation">,</span></span>
+<span class="line">  <span class="token property">&quot;predicate&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">    <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:logic&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">    <span class="token property">&quot;test&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">      <span class="token property">&quot;operation&quot;</span><span class="token operator">:</span> <span class="token string">&quot;not&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;predicate&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">      <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:has_effect&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;test&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">        <span class="token property">&quot;effect&quot;</span><span class="token operator">:</span> <span class="token string">&quot;minecraft:conduit_power&quot;</span></span>
+<span class="line">      <span class="token punctuation">}</span></span>
+<span class="line">    <span class="token punctuation">}</span></span>
+<span class="line">  <span class="token punctuation">}</span></span>
+<span class="line">  <span class="token property">&quot;break_chance&quot;</span><span class="token operator">:</span> <span class="token number">0.0</span> <span class="token comment">// This item will never break when used</span></span>
+<span class="line"><span class="token punctuation">}</span></span>
+<span class="line"></span></code></pre></div><!--]--></div><div class="vp-code-tab" id="v-1" role="tabpanel" aria-expanded="false"><div class="vp-code-tab-title">Block</div><!--[--><div class="language-json" data-highlighter="prismjs" data-ext="json"><pre><code class="language-json"><span class="line">If you want soldiers to transform into Wraiths</span>
+<span class="line">when interacting with a Dragon Egg<span class="token punctuation">,</span></span>
+<span class="line">here’s how you can define it. Place this under the block directory.</span>
+<span class="line"></span>
+<span class="line">Since Wraiths cannot interact with POIs<span class="token punctuation">,</span></span>
+<span class="line">there&#39;s no need to check whether the soldier is already a Wraith<span class="token punctuation">,</span></span>
+<span class="line">so we can set the predicate to Always True</span>
+<span class="line"></span>
+<span class="line"></span>
+<span class="line"><span class="token property">&quot;minecraft:dragon_egg&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">  <span class="token property">&quot;effect&quot;</span><span class="token operator">:</span> <span class="token punctuation">[</span></span>
+<span class="line">    <span class="token punctuation">{</span></span>
+<span class="line">      <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:conversion&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;function&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">        <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:clay_wraith&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">        <span class="token property">&quot;additional_data&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">          <span class="token property">&quot;LifeTicks&quot;</span><span class="token operator">:</span> <span class="token number">420</span><span class="token punctuation">,</span></span>
+<span class="line">          <span class="token property">&quot;WraithAttacks&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">            <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:lightning_attack&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">            <span class="token property">&quot;attack_properties&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">              <span class="token property">&quot;attack_type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;melee&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">              <span class="token property">&quot;damage&quot;</span><span class="token operator">:</span> <span class="token number">2.0</span></span>
+<span class="line">            <span class="token punctuation">}</span></span>
+<span class="line">          <span class="token punctuation">}</span></span>
+<span class="line">        <span class="token punctuation">}</span></span>
+<span class="line">      <span class="token punctuation">}</span></span>
+<span class="line">    <span class="token punctuation">}</span></span>
+<span class="line">  <span class="token punctuation">]</span><span class="token punctuation">,</span></span>
+<span class="line">    <span class="token property">&quot;predicate&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span></span>
+<span class="line">      <span class="token property">&quot;type&quot;</span><span class="token operator">:</span> <span class="token string">&quot;csr:always_true&quot;</span><span class="token punctuation">,</span></span>
+<span class="line">      <span class="token property">&quot;test&quot;</span><span class="token operator">:</span> <span class="token punctuation">{</span><span class="token punctuation">}</span></span>
+<span class="line">    <span class="token punctuation">}</span></span>
+<span class="line"><span class="token punctuation">}</span></span>
+<span class="line"></span></code></pre></div><!--]--></div><!--]--></div></div><!--[--><!--]--></div><footer class="vp-page-meta"><!----><div class="vp-meta-item git-info"><div class="vp-meta-item last-updated"><span class="meta-item-label">Last Updated: </span><time class="meta-item-info" datetime="2025-05-13T18:44:17.000Z" data-allow-mismatch>5/13/25, 6:44 PM</time></div><div class="vp-meta-item contributors"><span class="meta-item-label">Contributors: </span><span class="meta-item-info"><!--[--><!--[--><span class="contributor" title="email: lego_master@web.de">XcraX1</span><!----><!--]--><!--]--></span></div></div></footer><!----><!--[--><!--]--></main><!--]--></div><!--[--><!----><!--]--><!--]--></div>
+    <script type="module" src="/csr-wiki-v2/assets/app-CURSN12b.js" defer></script>
+  </body>
+</html>
