@@ -9,7 +9,7 @@
  *  [armor: Number],
  *  [armor_thg: Number],
  *  [knockback: Number],
- *  [anmated: boolean],
+ *  [animated: boolean],
  *  [type: String],
  * }>}
  */
@@ -25,7 +25,7 @@ export const itemList = new Map();
  *  [armor: Number]: *,
  *  [armor_thg: Number]: *,
  *  [knockback: Number]: *,
- *  [anmated: boolean]: *,
+ *  [animated: boolean]: *,
  *  [type: String]: *
  * }}
  */
@@ -96,7 +96,11 @@ itemList.set("porkchop", {img: "/minecraft/items/porkchop"});
 itemList.set("stone_hoe", {img: "/minecraft/items/stone_hoe"});
 itemList.set("flint", {img: "/minecraft/items/flint"});
 itemList.set("heart_of_the_sea", {img: "/minecraft/items/heart_of_the_sea", rarity: "#FFFF55"});
+itemList.set("heavy_core", {img: "/minecraft/items/heavy_core", rarity: "#FF55FF"});
+
 itemList.set("honey_bottle", {img: "/minecraft/items/honey_bottle"});
+itemList.set("honeycomb", {img: "/minecraft/items/honeycomb"});
+
 itemList.set("debug_stick", {img: "/minecraft/items/debug_stick", animated: true, rarity: "#FF55FF"});
 
 itemList.set("breeze_rod", {img: "/minecraft/items/breeze_rod"});
@@ -176,6 +180,8 @@ itemList.set("hamster_wheel", {img: "/blocks/hamster_wheel"});
 itemList.set("chip_assembler", {img: "/blocks/chip_assembler"});
 itemList.set("easel", {img: "/blocks/easel"});
 itemList.set("escritoire", {img: "/blocks/escritoire"});
+itemList.set("charging_pad", {img: "/blocks/charging_pad"});
+itemList.set("cactus_house", {img: "/blocks/cactus_house"});
 
 
 itemList.set("blank_chip", {img: "/chips/blank_chip"});
@@ -190,6 +196,8 @@ itemList.set("target_animals_chip", {img: "/chips/target_animals_chip"});
 itemList.set("target_monsters_chip", {img: "/chips/target_monsters_chip"});
 itemList.set("target_animals_no_babies_chip", {img: "/chips/target_monsters_no_babies_chip"});
 itemList.set("blueprint_chip", {img: "/chips/blueprint_chip"});
+itemList.set("bee_keeping_chip", {img: "/chips/bee_keeping_chip"});
+itemList.set("electrician_chip", {img: "/chips/electrician_chip"});
 
 
 itemList.set("blank_addon", {img: "/addons/blank_addon"});
@@ -199,6 +207,14 @@ itemList.set("treasury_addon", {img: "/addons/treasury_addon"});
 itemList.set("target_animals_addon", {img: "/addons/target_animals_addon"});
 itemList.set("target_monsters_addon", {img: "/addons/target_monsters_addon"});
 itemList.set("target_ignore_babies_addon", {img: "/addons/target_ignore_babies_addon"});
+itemList.set("acceleration_I_addon", {img: "/addons/acceleration_I_addon"});
+itemList.set("acceleration_II_addon", {img: "/addons/acceleration_II_addon"});
+
+itemList.set("small_battery", {img: "/items/small_battery"});
+itemList.set("large_battery", {img: "/items/large_battery"});
+itemList.set("small_battery_(Full)", {img: "/items/small_battery_full"});
+itemList.set("large_battery_(Full)", {img: "/items/large_battery_full"});
+
 
 itemList.set("blueprint_page", {img: "/items/blueprint_page"});
 itemList.set("farm_blueprint", {img: "/items/farm_blueprint"});

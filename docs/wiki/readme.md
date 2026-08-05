@@ -24,7 +24,9 @@ An overview all new items introduced.
 * [Clay Disruptor](./items/clay-disruptor.md)
 * [Statometer](./items/statometer.md)
 * [Hamster Wheel](./items/hamster-wheel.md)
+* [Batteries](./items/batteries.md)
 * [Chips and Addons](./items/chips-and-addons.md)
+* [Charging Pad](./items/charging_pad.md)
 * [Blueprints](./items/blueprints.md)
 
 

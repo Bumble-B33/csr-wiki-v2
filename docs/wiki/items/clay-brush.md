@@ -6,7 +6,7 @@
     <Item name="clay_brush_command"/>
   </template>
   <template v-slot:info>
-    Commands Soldiers loyal to you to sit or stand up.
+    Commands Soldiers loyal to you to sit, follow your or do their default behavior up.
   </template>
 </ImgInfo>
 
@@ -17,7 +17,8 @@
   </template>
   <template v-slot:info>
     Give this Soldier a special block to which it will return and can interact with
-    Left-click a Block to save it, Right-click a Soldier to make it known.
+    Left-click a Block to save it, Sneak-Right-click on a Block to include its side, Right-click a Soldier to make it known.
+    
   </template>
 </ImgInfo>
 

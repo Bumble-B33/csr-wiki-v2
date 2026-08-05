@@ -20,7 +20,7 @@ Soldiers need to be [loyal](../clay-soldiers.md#gaining-loyalty-from-a-team) to 
 
 ## Generating Power
 
-By using a Redstone on the Wheel it gains the Ability to generate power.
+By using a [Battery](./batteries.md) on the Wheel it gains the Ability to generate power.
 
 ## Obtaining
 

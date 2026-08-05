@@ -77,7 +77,9 @@ export default defineUserConfig({
                         'clay-disruptor',
                         'statometer.md',
                         'hamster-wheel.md',
+                        'batteries.md',
                         'chips-and-addons.md',
+                        'charging_pad.md',
                         'blueprints.md'
                     ],
                 }
