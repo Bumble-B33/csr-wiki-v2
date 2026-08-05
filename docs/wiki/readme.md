@@ -39,4 +39,4 @@ An overview all new items introduced.
 
 
 ## Game Settings & Configuration
-* [Config File](./config.md#configuration-settings)
+* [Config File](./config.md#configuration)
