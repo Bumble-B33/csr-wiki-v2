@@ -11,6 +11,7 @@ File location differs by mod loader:
 | `shearBladeRecipeEnabled` | `true`/`false` |  `true` | Enables or Disables the Crafting of Shear Blades from Shears                     |
 | `soldierDropInventory`    | `true`/`false` |  `true` | Whether Clay Soldiers should drop their Inventory on death                       |
 | `soldierDropSelf`         |    `[0,1]`     |   `0.5` | Chance for Clay Soldiers to drop them self on death                              |
+| `soldierPlayerDropSelf`   |    `[0,1]`     |     `1` | Chance for Clay Soldiers to drop them self when killed by a player               |
 
 
 :::code-tabs#config-location
